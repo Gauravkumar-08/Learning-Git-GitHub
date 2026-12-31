@@ -1,0 +1,35 @@
+Is git a company? Who own it?
+>> No git is not a company 
+The Linux foundation maintains git developed by Linus Torvalds in 2005.
+
+#GIT
+:: tracking changes in Source code during Software Development. 
+
+#GITHUB
+:: Company that provides Hosting Service for Git Repositories.
+founded in 2008.
+Yes Github is company that is now owned by microsoft. microsoft aquires in 2018. 
+
+what is Git & GitHub ? are they the same things?
+>> GitHub is a 'Hub' or online platform for managing 'Git' Repositories. They are both maintained by two different companies and they are not the  same thing.
+
+Is Git/GitHub only Used for codes?
+Yes mostly in software Development, But There are other Uses too.
+ 1. Documentation
+ 2. Research Papers
+ 3. Education 
+ 4. Project Management 
+ 5. Books
+
+Rookies Mistakes
+>> Not committing your changes before pulling from the remote. you will accidentally erase your changes.
+
+Alternatives and Preferences 
+-SourceForge
+-GitkraKen
+-GitLab
+-Bitbucket
+
+~for Version control, Git is the best.
+~for Using Git on the cloud. Github is best
+~for Using GitHub without having to Use terminal commands, Github Desktop is best

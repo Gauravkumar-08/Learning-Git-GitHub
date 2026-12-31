@@ -1,0 +1,28 @@
+what is exactly is Git?
+
+>> Git is a free and open source version control System for your code.
+>> This is basically means that it manages changes to a project without overwrittiing any part of that project.
+>> Git is basically a collection of Notes on the most recently worked on project files as well as a nice, chronological history of what has changed.
+>> More formally , Git  is a Distributed Version control System(VCS).
+shared Digital diary for computer code, allowing many people to write in it while keeping a record of all changes. 
+>> Git lets multiples Users track Changes In Source Code during Software Development maintaing a history of code changes and ensuring tracebility
+
+History of Git 
+
+Git war created for use in the Development of Linux kernel by linus torvalds
+ 
+ Linus wanted to Create a tool that was:
+ Distributed: Unlike other sytems where a control Repository was required.
+ Compatible: The new tool would incoorporate as many features and workflows as BitKeeper.
+ Secure: Ensure the intergrity of source code and protect against corruption , accidentaly or malicious. 
+
+
+what exactly does version control mean in Git?
+ 
+>> git allows each person to have a complete copy of the project on their own complete copy of the project on their own computer making it easy to track changes, collabroate and merge their works seamlessly.
+>> they start by getting up a git storage  space(Repository) ofr their book project.
+>> Each person downloads the Repository to their local machine.
+>> Instead of emailing drafts they make changes to the repository.
+
+
+
