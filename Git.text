@@ -24,5 +24,11 @@ what exactly does version control mean in Git?
 >> Each person downloads the Repository to their local machine.
 >> Instead of emailing drafts they make changes to the repository.
 
+Four Type of Git Stages
+ 1. Untracked: Git does not know about the file, since it's not commited. New file
+ 2. Modified : We made changes in the earlier commited file.
+ 3. Unmodified: No changes in file
+ 4. Staged: File ready to be commited 
+
 
 
